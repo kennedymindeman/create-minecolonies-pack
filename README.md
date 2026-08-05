@@ -1,7 +1,7 @@
-# Create + MineColonies (Forge 1.20.1)
+# Create + MineColonies + ComputerCraft (Forge 1.20.1)
 
 A [packwiz](https://packwiz.infra.link/) modpack: Create 6.0.8 + MineColonies
-1.1.1274 + CC: Tweaked / Advanced Peripherals, with QoL and performance mods.
+1.1.1274 + CC: Tweaked 1.120.0 / Advanced Peripherals, with QoL and performance mods.
 Minecraft 1.20.1, Forge 47.4.10, 28 mods. This repo is the single source of
 truth — servers and clients both sync from it, so everyone stays on identical
 versions.
