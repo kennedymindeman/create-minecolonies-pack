@@ -1,0 +1,13 @@
+name = "Create + MineColonies"
+author = "Kennedy"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "373b7ab36c13195e2452e46844d6b5ac1b5a7a950d26a77063ea340dc93e21e0"
+
+[versions]
+forge = "47.4.10"
+minecraft = "1.20.1"
