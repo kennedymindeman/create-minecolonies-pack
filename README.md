@@ -40,6 +40,28 @@ change: restart it. Set RAM in `user_jvm_args.txt` (e.g. `-Xmx4G`).
    into the instance's `minecraft/` folder.
 4. Launch. Mods download/update automatically before every start.
 
+## Client extras (manual for now — not yet synced by the pack)
+
+Set up by hand on Kennedy's client, 2026-08-04. TODO: add these to packwiz
+so every client gets them automatically (`packwiz mr add <slug>` works for
+resource packs and shaders too), and they stop being per-machine setup.
+
+- **RAM**: bump the instance to 8 GB (Prism → Settings → Java → Memory).
+  The pack idles near the 4 GB Prism default before shaders even load.
+- `resourcepacks/Faithful 64x - Beta 9.zip` — Modrinth `faithful-64x`, the
+  only build for 1.20.1. Don't grab newer releases (Release 14+): they
+  target 1.21.x, where the GUI moved to `gui/sprites/` and `grass.png` was
+  renamed, so hearts/hunger and grass tufts silently fall back to vanilla.
+- `resourcepacks/Faithful 64x - AppleSkin.zip` — Modrinth
+  `faithful-64x-for-appleskin` (NOT `faithful-64x-appleskin-addon`, which
+  is 1.21-only). 64x saturation outline matching Faithful. Its pack.mcmeta
+  declares `pack_format: 75` + `supported_formats`, unreadable on 1.20.1 —
+  patch to `pack_format: 15`. Enable ABOVE Faithful in the pack list.
+- `shaderpacks/ComplementaryReimagined_r5.8.1.zip` — newest 1.20.1/Iris
+  build on Modrinth. Runs on the pack's Oculus 1.8.0 + Embeddium +
+  oculus-flywheel-compat stack. If a future version needs newer Iris,
+  r5.5.1 and r5.3 are known-good fallbacks.
+
 ## Editing the pack
 
 Install packwiz, then in a checkout:
