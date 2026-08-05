@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "README.md"
-hash = "afc8d65ed182d811d828328c4dc9073f5ebe8a1aed32237b285785a5a636cef9"
-
-[[files]]
 file = "mods/advancedperipherals.pw.toml"
 hash = "c7af4f96de5fa87d892dfd38ac42ce3fb55d738bdf38506550277838ca44b643"
 metafile = true
@@ -143,7 +139,3 @@ metafile = true
 file = "mods/xaeros-world-map.pw.toml"
 hash = "d08d445bae50b78091dfe85336456b768c8c29ee807dfea6c65497f1371443ff"
 metafile = true
-
-[[files]]
-file = "server/start.sh"
-hash = "0dfa912750fb3dcaa6ab985c77eaafa2b4d3f0a3bfa0b06f7472967f347181ca"
